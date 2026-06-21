@@ -1,0 +1,6 @@
+allowBuilds:
+  electron: true
+  esbuild: true
+
+overrides:
+  dompurify: 3.4.11
